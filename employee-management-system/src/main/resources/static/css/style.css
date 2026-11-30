@@ -1,0 +1,382 @@
+
+/* GENERAL */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b1120;
+    color: #e5e7eb;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* NAVBAR */
+.main-navbar {
+    background: #111c32;
+    border-bottom: 1px solid #263550;
+    padding: 16px 0;
+}
+
+.navbar-brand {
+    font-size: 23px;
+    letter-spacing: 0.5px;
+}
+
+.navbar-brand span {
+    color: #38bdf8;
+}
+
+.system-status {
+    color: #a7f3d0;
+    font-size: 13px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #22c55e;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.admin-icon {
+    background: #233657;
+    color: #60a5fa;
+    border-radius: 50%;
+    width: 38px;
+    height: 38px;
+    display: grid;
+    place-items: center;
+    font-size: 19px;
+}
+
+/* HEADING */
+.dashboard-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.section-tag {
+    color: #38bdf8;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.dashboard-heading h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #f8fafc;
+}
+
+.subtitle,
+.dashboard-date {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+/* OVERVIEW */
+.overview-card {
+    background: #151f33;
+    border: 1px solid #263550;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    height: 100%;
+    transition: 0.3s ease;
+}
+
+.overview-card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.overview-card h6 {
+    color: #f1f5f9;
+    font-weight: 600;
+}
+
+.overview-card p {
+    color: #94a3b8;
+    font-size: 12px;
+    margin: 0;
+}
+
+.overview-icon {
+    min-width: 45px;
+    height: 45px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 21px;
+}
+
+.blue-icon {
+    background: #173b65;
+    color: #60a5fa;
+}
+
+.purple-icon {
+    background: #38285d;
+    color: #c4b5fd;
+}
+
+.green-icon {
+    background: #174a3b;
+    color: #6ee7b7;
+}
+
+/* CARDS */
+.dashboard-card {
+    background: #151f33;
+    border: 1px solid #263550;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: border-color 0.3s ease;
+}
+
+.dashboard-card:hover {
+    border-color: #3b82f6;
+}
+
+.card-heading {
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    border-bottom: 1px solid #293750;
+    background: #19263d;
+}
+
+.heading-icon {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    background: #1d4776;
+    color: #60a5fa;
+    border-radius: 9px;
+    font-size: 19px;
+}
+
+.card-heading h5 {
+    color: #f8fafc;
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0 0 4px;
+}
+
+.card-heading p {
+    color: #94a3b8;
+    font-size: 12px;
+    margin: 0;
+}
+
+.card-content {
+    padding: 24px;
+}
+
+/* FORM */
+.form-label {
+    color: #cbd5e1;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 9px;
+}
+
+.form-control,
+.form-select {
+    background-color: #0d1729;
+    color: #f8fafc;
+    border: 1px solid #35445f;
+    border-radius: 7px;
+    padding: 11px 13px;
+    transition: 0.25s ease;
+}
+
+.form-control::placeholder {
+    color: #718096;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #101e34;
+    color: white;
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.15);
+    outline: none;
+}
+
+.form-select option {
+    background: #151f33;
+    color: white;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
+/* BUTTONS */
+.btn {
+    border-radius: 7px;
+    padding: 10px 17px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.25s ease;
+}
+
+.btn-primary-custom,
+.report-button {
+    background: #2563eb;
+    color: white;
+    border: 1px solid #2563eb;
+}
+
+.btn-primary-custom:hover,
+.report-button:hover {
+    background: #1d4ed8;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.25);
+}
+
+.btn-outline-custom {
+    color: #cbd5e1;
+    background: transparent;
+    border: 1px solid #475569;
+}
+
+.btn-outline-custom:hover {
+    color: white;
+    background: #263550;
+    border-color: #60a5fa;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+}
+
+/* EMPLOYEE TABLE */
+.employee-table {
+    color: #e2e8f0;
+    margin-bottom: 0;
+    border-color: #293750;
+}
+
+.employee-table thead th {
+    background: #1e2c45;
+    color: #93c5fd;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 15px;
+    white-space: nowrap;
+    border-color: #35445f;
+}
+
+.employee-table tbody td {
+    background: #151f33;
+    color: #dbeafe;
+    padding: 14px 15px;
+    border-color: #293750;
+    font-size: 13px;
+}
+
+.employee-table tbody tr {
+    transition: 0.2s ease;
+}
+
+.employee-table tbody tr:hover td {
+    background: #20304b;
+}
+
+.employee-table .btn {
+    padding: 6px 10px;
+    margin: 2px;
+}
+
+/* REPORTS */
+.report-icon {
+    background: #21483f;
+    color: #6ee7b7;
+}
+
+.report-box {
+    background: #101a2c;
+    border: 1px solid #2d3d58;
+    border-radius: 10px;
+    padding: 19px;
+    height: 100%;
+    transition: 0.3s ease;
+}
+
+.report-box:hover {
+    border-color: #38bdf8;
+    transform: translateY(-3px);
+}
+
+.report-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #60a5fa;
+    margin-bottom: 14px;
+}
+
+.report-title label {
+    color: #cbd5e1;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* MESSAGE */
+#message {
+    color: #6ee7b7;
+    font-weight: 500;
+}
+
+/* FOOTER */
+.dashboard-footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #263550;
+    margin-top: 30px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.dashboard-footer span {
+    color: #38bdf8;
+}
+
+.dashboard-footer small {
+    color: #64748b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .dashboard-heading h1 {
+        font-size: 24px;
+    }
+
+    .dashboard-date {
+        display: none;
+    }
+
+    .card-content {
+        padding: 16px;
+    }
+
+    .card-heading {
+        padding: 16px;
+    }
+}
