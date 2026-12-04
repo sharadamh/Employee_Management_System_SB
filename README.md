@@ -61,12 +61,14 @@ The system manages the following information:
 5. Ensure that the database connection is working properly.
 
 ### Environment Variables
-Variable	Description	Example
-PORT=3000
-DB_URL=your_database_url
-DB_USERNAME=your_database_username
-DB_PASSWORD=your_database_password
-NODE_ENV=production
+
+| **Variable** | **Description** | **Example** |
+|---|---|---|
+| `PORT` | Port number on which the server runs | `3000` |
+| `DB_URL` | Database connection URL | `your_database_url` |
+| `DB_USERNAME` | Database username | `your_database_username` |
+| `DB_PASSWORD` | Database password | `your_database_password` |
+| `NODE_ENV` | Application environment | `production` |
 
 
 ### How to Run
