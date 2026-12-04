@@ -17,8 +17,8 @@ Clear employee input form.
 
 ### Technologies Used
 
--Java 21
--Spring Boot 3.3.5
+- Java 21
+- Spring Boot 3.3.5
 -Spring Web
 -Spring Data JPA
 -MySQL / TiDB Cloud
