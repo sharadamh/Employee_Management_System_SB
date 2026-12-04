@@ -6,51 +6,51 @@ The Employee Management System is a web-based application developed to manage em
 
 ### Features
 
-Add new employee details.
-View all employee records.
-Display Employee ID, Name, Date of Joining, Gender, and Basic Salary.
-Search employees by name prefix.
-Search employees by years of experience.
-Search employees by minimum salary.
-View all employee records.
-Clear employee input form.
+- Add new employee details.
+- View all employee records.
+- Display Employee ID, Name, Date of Joining, Gender, and Basic Salary.
+- Search employees by name prefix.
+- Search employees by years of experience.
+- Search employees by minimum salary.
+- View all employee records.
+- Clear employee input form.
 
 ### Technologies Used
 
 - Java 21
 - Spring Boot 3.3.5
--Spring Web
--Spring Data JPA
--MySQL / TiDB Cloud
--HTML5
--CSS3
--JavaScript
--Bootstrap 5
--Maven
--Docker
--Render
--Git and GitHub
+- Spring Web
+- Spring Data JPA
+- MySQL / TiDB Cloud
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5
+- Maven
+- Docker
+- Render
+- Git and GitHub
 
 ### Employee Details
 
 The system manages the following information:
-Employee ID
-Employee Name
-Date of Joining
-Gender
-Basic Salary
+- Employee ID
+- Employee Name
+- Date of Joining
+- Gender
+- Basic Salary
 
 ### Validation Rules
--Employee name must not be empty.
--Employee name should contain valid characters.
--Date of joining must be a valid date.
--Gender must be selected.
--Basic salary must be a valid numeric value.
--Basic salary must not be negative.
--Employee ID should be unique.
--Experience search should accept valid numeric values.
--Minimum salary search should accept valid numeric values.
--Required fields must be filled before submitting the employee form.
+- Employee name must not be empty.
+- Employee name should contain valid characters.
+- Date of joining must be a valid date.
+- Gender must be selected.
+- Basic salary must be a valid numeric value.
+- Basic salary must not be negative.
+- Employee ID should be unique.
+- Experience search should accept valid numeric values.
+- Minimum salary search should accept valid numeric values.
+- Required fields must be filled before submitting the employee form.
 
 ### Database & Environment Setup
 
@@ -63,9 +63,9 @@ Basic Salary
 ### Environment Variables
 Variable                	Description
 PORT	                    Application port
-DB_URL	                  Database connection URL
-DB_USERNAME	              Database username
-DB_PASSWORD	              Database password
+DB_URL	                    Database connection URL
+DB_USERNAME	                Database username
+DB_PASSWORD	                Database password
 
 
 ### How to Run
