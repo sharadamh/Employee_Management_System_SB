@@ -115,7 +115,7 @@ https://employeemanagementsystemsb-employee.vercel.app/
 
 Screenshots
 ### Home Page
-![Employee Dashboard](screenshots/1.png)
+![Employee Dashboard](1.png)
 
 ### Employee Form
 ![Employee Form](screenshots/2.png)
