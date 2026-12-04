@@ -62,11 +62,11 @@ The system manages the following information:
 
 ### Environment Variables
 Variable	Description	Example
-PORT	Port number on which the server runs	3000
-DB_URL	Database connection URL	your_database_url
-DB_USERNAME	Database username	your_database_username
-DB_PASSWORD	Database password	your_database_password
-NODE_ENV	Application environment	production
+PORT=3000
+DB_URL=your_database_url
+DB_USERNAME=your_database_username
+DB_PASSWORD=your_database_password
+NODE_ENV=production
 
 
 ### How to Run
@@ -94,15 +94,17 @@ git clone https://github.com/sharadamh/Employee_Management_System_SB.git
     http://localhost:8080
 
 ### API Endpoints
-Method	Endpoint	Description
-GET	/api/v1/employees	Get all employees
-GET	/api/v1/employees/{id}	Get employee by ID
-POST	/api/v1/employees	Add a new employee
-PUT	/api/v1/employees/{id}	Update employee details
-DELETE	/api/v1/employees/{id}	Delete an employee
-GET	/api/v1/employees/search?name={name}	Search employees by name
-GET	/api/v1/employees/filter/experience	Filter employees by experience
-GET	/api/v1/employees/filter/salary?minSalary={amount}	Filter employees by minimum salary
+| **Method** | **Endpoint** | **Description** |
+| ---------- | ------------------------------------------- | ------------------------- |
+| GET        | `/api/v1/employees`                         | Get all employees         |
+| GET        | `/api/v1/employees/{id}`                    | Get employee by ID        |
+| POST       | `/api/v1/employees`                         | Add a new employee        |
+| PUT        | `/api/v1/employees/{id}`                    | Update employee details  |
+| DELETE     | `/api/v1/employees/{id}`                    | Delete an employee       |
+| GET        | `/api/v1/employees/search?name={name}`       | Search employees by name |
+| GET        | `/api/v1/employees/filter/experience`        | Filter by experience     |
+| GET        | `/api/v1/employees/filter/salary?minSalary={amount}` | Filter by minimum salary |
+
 
 ### Live Demo Link
 
