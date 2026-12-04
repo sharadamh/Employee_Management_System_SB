@@ -61,11 +61,12 @@ The system manages the following information:
 5. Ensure that the database connection is working properly.
 
 ### Environment Variables
-Variable                	Description
-PORT	                    Application port
-DB_URL	                    Database connection URL
-DB_USERNAME	                Database username
-DB_PASSWORD	                Database password
+Variable	Description	Example
+PORT	Port number on which the server runs	3000
+DB_URL	Database connection URL	your_database_url
+DB_USERNAME	Database username	your_database_username
+DB_PASSWORD	Database password	your_database_password
+NODE_ENV	Application environment	production
 
 
 ### How to Run
@@ -93,16 +94,15 @@ git clone https://github.com/sharadamh/Employee_Management_System_SB.git
     http://localhost:8080
 
 ### API Endpoints
-Method	Endpoint	                                              Description
-GET    	/api/v1/employees	                                     Get all employees
-GET	    /api/v1/employees/{id}	                               Get employee by ID
-POST	  /api/v1/employees	                                     Add a new employee
-PUT	    /api/v1/employees/{id}	                               Update employee details
-DELETE	/api/v1/employees/{id}	                               Delete an employee
-GET	    /api/v1/employees/search?name={name}	                Search employees by name
-GET	    /api/v1/employees/filter/experience	                Filter employees by experience
-GET	    /api/v1/employees/filter/salary?minSalary={amount}	 Filter employees by minimum salary
-
+Method	Endpoint	Description
+GET	/api/v1/employees	Get all employees
+GET	/api/v1/employees/{id}	Get employee by ID
+POST	/api/v1/employees	Add a new employee
+PUT	/api/v1/employees/{id}	Update employee details
+DELETE	/api/v1/employees/{id}	Delete an employee
+GET	/api/v1/employees/search?name={name}	Search employees by name
+GET	/api/v1/employees/filter/experience	Filter employees by experience
+GET	/api/v1/employees/filter/salary?minSalary={amount}	Filter employees by minimum salary
 
 ### Live Demo Link
 
